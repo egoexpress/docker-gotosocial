@@ -1,6 +1,6 @@
 services:
   app:
-    image: superseriousbusiness/gotosocial:0.22.3
+    image: superseriousbusiness/gotosocial:0.22.6
     restart: "always"
     networks:
       - frontend
